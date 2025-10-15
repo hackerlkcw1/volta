@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Para Miah — Kauan</title>
+  <style>
+    :root{--bg:#FFF7FB;--accent:#ff6b9a;--card:#ffffff;--muted:#6b6b6b}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:linear-gradient(180deg,var(--bg),#FFEFF6);color:#222}
+    .container{max-width:920px;margin:40px auto;padding:24px}
+    .card{background:var(--card);border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,0.08);padding:28px}
+    header{display:flex;gap:20px;align-items:center}
+    .avatar{width:84px;height:84px;border-radius:50%;background:linear-gradient(135deg,#ffd6e0,#ffb3d1);display:flex;align-items:center;justify-content:center;font-weight:700;color:#fff;font-size:28px}
+    h1{margin:0;font-size:28px;color:#222}
+    p.lead{margin:8px 0 0;color:var(--muted)}
+
+    .hero{display:grid;grid-template-columns:1fr 320px;gap:24px;margin-top:22px}
+    .lyrics{line-height:1.6}
+    .lyrics h2{margin-top:0}
+    .meta{font-size:14px;color:var(--muted);margin-bottom:12px}
+
+    .player{background:linear-gradient(180deg,#fff,#fff);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:12px;align-items:center}
+    .play-btn{appearance:none;border:0;background:linear-gradient(90deg,var(--accent),#ff8bb4);color:#fff;padding:12px 18px;border-radius:999px;font-weight:700;font-size:16px;cursor:pointer;box-shadow:0 6px 18px rgba(255,107,154,0.24)}
+    .small{font-size:13px;color:var(--muted)}
+
+    .lyrics .verse{padding:10px 12px;border-radius:10px;margin:8px 0}
+    .verse.verse-1{background:linear-gradient(90deg,rgba(255,235,241,0.7),rgba(255,248,250,0.7))}
+    .verse.verse-2{background:linear-gradient(90deg,rgba(255,243,233,0.7),rgba(255,250,248,0.7))}
+    .pre{font-style:italic;color:#8a5a6b}
+
+    .cta{display:flex;gap:12px;align-items:center;margin-top:16px}
+    .btn-rose{background:transparent;border:2px solid var(--accent);padding:10px 16px;border-radius:999px;color:var(--accent);font-weight:700;cursor:pointer}
+
+    .note{margin-top:14px;font-size:13px;color:var(--muted)}
+
+    /* floating hearts */
+    .hearts{position:fixed;right:18px;bottom:18px;display:flex;flex-direction:column;gap:8px}
+    .heart{width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,#ff9ebc,#ff6b9a);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;box-shadow:0 8px 24px rgba(255,107,154,0.18);transform-origin:center;animation:float 3.6s ease-in-out infinite}
+    .heart:nth-child(2){width:38px;height:38px;animation-duration:4.1s}
+    .heart:nth-child(3){width:30px;height:30px;animation-duration:5s}
+    @keyframes float{0%{transform:translateY(0) rotate(0)}50%{transform:translateY(-10px) rotate(-6deg)}100%{transform:translateY(0) rotate(0)} }
+
+    footer{margin-top:18px;text-align:center;color:var(--muted);font-size:13px}
+
+    @media(max-width:840px){.hero{grid-template-columns:1fr;}.hearts{display:none}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <header>
+        <div class="avatar">KM</div>
+        <div>
+          <h1>Para Miah — com amor, Kauan</h1>
+          <p class="lead">Uma canção, um abraço, mil promessas — criada só pra você.</p>
+        </div>
+      </header>
+
+      <div class="hero">
+        <section>
+          <div class="meta">Ritmo: Pop romântico acústico • BPM sugerido: <strong>92 BPM</strong> • Tom sugerido: G maior</div>
+
+          <div class="lyrics">
+            <h2>Letra</h2>
+
+            <div class="verse verse-1">
+              <strong>[Verso 1]</strong>
+              <div>Miah, já faz um tempo que eu não te vejo sorrir<br>
+              E o mundo perde a cor quando você não tá aqui<br>
+              Eu erro tentando acertar,<br>
+              Mas é teu nome que eu não consigo apagar</div>
+            </div>
+
+            <div class="verse">
+              <strong>[Pré-refrão]</strong>
+              <div class="pre">Cada lembrança tua vem,<br>
+              Como um raio num céu sem ninguém<br>
+              E eu só queria te dizer…</div>
+            </div>
+
+            <div class="verse verse-2">
+              <strong>[Refrão]</strong>
+              <div>Miah, volta pra mim, meu bem<br>
+              Sem você, não sou ninguém<br>
+              Prometo ser melhor, te dar o que faltou<br>
+              Miah, eu juro que aprendi<br>
+              O amor é mais quando tem você aqui<br>
+              Me deixa te provar, que é contigo o meu lugar</div>
+            </div>
+
+            <div class="verse">
+              <strong>[Verso 2]</strong>
+              <div>Teu perfume ainda mora no meu travesseiro<br>
+              Teu “tchau” ecoa em mim o dia inteiro<br>
+              E se eu pudesse voltar no tempo,<br>
+              Era teu abraço que eu escolheria primeiro</div>
+            </div>
+
+            <div class="verse">
+              <strong>[Ponte]</strong>
+              <div>Kauan ainda te espera, Miah<br>
+              Coração aberto, melodia fria<br>
+              Mas se você voltar pra mim,<br>
+              Juro que vai ser pra sempre assim</div>
+            </div>
+
+            <div class="verse">
+              <strong>[Refrão Final]</strong>
+              <div>Miah, volta pra mim, meu bem<br>
+              Sem você, não sou ninguém<br>
+              Prometo ser melhor, te dar o que faltou<br>
+              Miah, eu juro que aprendi<br>
+              O amor é mais quando tem você aqui<br>
+              Me deixa te provar…<br>
+              Que é contigo o meu lugar</div>
+            </div>
+
+          </div>
+
+         
+        </section>
+
+        <aside class="player">
+          <div style="text-align:center">
+            <strong>Tocar a música</strong>
+            <div class="small">Clique em play </div>
+          </div>
+
+          <!-- Coloque o arquivo de música em /music/song.mp3 -->
+          <audio id="audio" src="music/song.mp3" preload="metadata"></audio>
+          <button id="play" class="play-btn">▶︎ Tocar</button>
+
+          <div class="cta">
+            <button id="messageBtn" class="btn-rose">mensagem bonita</button>
+            <div class="small"></div>
+          </div>
+
+          <div id="sweet" style="display:none;text-align:center;margin-top:6px;padding:12px;border-radius:10px;background:linear-gradient(90deg,rgba(255,245,250,0.6),rgba(255,250,248,0.6))">
+            <strong>Mensagem para Miah</strong>
+            <div style="margin-top:8px">Miah, cada passo que eu dou hoje me lembra o quanto você é importante. Se puder, volta pra gente tentar de novo — com mais cuidado, com mais carinho, com todo o amor que eu aprendi a ter por você.</div>
+          </div>
+
+        </aside>
+      </div>
+
+      <footer>
+        <div>Feito com carinho por Kauan • Boa sorte ❤️</div>
+      </footer>
+    </div>
+  </div>
+
+  <div class="hearts" aria-hidden="true">
+    <div class="heart">❤</div>
+    <div class="heart">❤</div>
+    <div class="heart">❤</div>
+  </div>
+
+  <script>
+    // Player controls
+    const audio = document.getElementById('audio');
+    const btn = document.getElementById('play');
+    const messageBtn = document.getElementById('messageBtn');
+    const sweet = document.getElementById('sweet');
+
+    btn.addEventListener('click', ()=>{
+      if(audio.paused){
+        audio.play().catch(()=>{
+          alert('O navegador pode bloquear autoplay — clique no botão novamente para tocar.');
+        });
+        btn.textContent = '⏸ Pausar';
+      } else {
+        audio.pause();
+        btn.textContent = '▶︎ Tocar';
+      }
+    });
+
+    messageBtn.addEventListener('click', ()=>{
+      sweet.style.display = sweet.style.display === 'none' ? 'block' : 'none';
+      // opcional: copiar mensagem para a área de transferência
+      const text = 'Miah, cada passo que eu dou hoje me lembra o quanto você é importante. Se puder, volta pra gente tentar de novo — com mais cuidado, com mais carinho, com todo o amor que eu aprendi a ter por você.';
+      navigator.clipboard?.writeText(text).catch(()=>{});
+    });
+  </script>
+
+  <!--
+    INSTRUÇÕES:
+    1) Salve este arquivo como index.html
+    2) Crie uma pasta chamada "music" no mesmo diretório e coloque sua música como "song.mp3" -> /music/song.mp3
+    3) Abra index.html em um navegador (Chrome, Edge, Firefox) para testar.
+    4) Se quiser que eu ajuste o texto, as cores, ou gere imagens/um zip pronto, me avisa!
+  -->
+</body>
+</html>
